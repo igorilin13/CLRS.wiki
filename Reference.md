@@ -157,7 +157,7 @@
 * Matrix: #main.graph.algorithms.shortest.all.MatrixShortestPaths
 * Floyd-Warshall algorithm: #main.graph.algorithms.shortest.all.FloydWarshallShortestPaths
 * Transitive closure: #main.graph.algorithms.shortest.all.TransitiveClosure
-* Johnson’s algorithm: #main.graph.algorithms.shortest.all.JohnsonAllShortestPaths
+* Johnson algorithm: #main.graph.algorithms.shortest.all.JohnsonAllShortestPaths
 ```
 
 #### Chapter 26: Maximum Flow
@@ -186,7 +186,7 @@
 
 #### Chapter 30: Polynomials and the FFT
 ```bash
-* #main.polynomial.Polynomial
+* eval, plus/minus, multiplication: #main.polynomial.Polynomial
 ```
 
 #### Chapter 31: Number-Theoretic Algorithms
