@@ -193,7 +193,7 @@
 ```bash
 * Euclid algorithm:            #main.number.NumberAlgorithms.euclid()
 * Euclid algorithm (extended): #main.number.NumberAlgorithms.extEuclid()
-* Modular linear equation:     #main.number.NumberAlgorithms.modularSolve(	)
+* Modular linear equation:     #main.number.NumberAlgorithms.modularSolve()
 * Modular exponentiation:      #main.number.NumberAlgorithms.modularExp()
 * Pseudoprime:                 #main.number.NumberAlgorithms.isPseudoPrime()
 * Miller-Rabin prime:          #main.number.NumberAlgorithms.isMillerRabinPrime()
